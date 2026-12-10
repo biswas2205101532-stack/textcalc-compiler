@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TextCalc Online Compiler</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div>
+        <h1>TextCalc Online Compiler</h1>
+        <p>A simple online compiler for the TextCalc language.</p>
+      </div>
+      <span class="tag">Flex + Bison</span>
+    </header>
+
+    <section class="panel">
+      <div class="section-heading">
+        <label for="code">Write your TextCalc code</label>
+        <button id="exampleBtn" class="secondary" type="button">Load example</button>
+      </div>
+      <textarea id="code" spellcheck="false" aria-label="TextCalc code">set a = 10;
+set b = 20;
+show a + b;
+show a * b;
+show "Hello World";</textarea>
+      <div class="actions">
+        <button id="runBtn" type="button">▶ Run Code</button>
+        <button id="clearBtn" class="secondary" type="button">Clear</button>
+        <span id="status" role="status">Ready</span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <h2>Output</h2>
+        <button id="clearOutputBtn" class="secondary" type="button">Clear output</button>
+      </div>
+      <pre id="output" class="output">Your program output will appear here.</pre>
+      <h2 class="error-title">Errors</h2>
+      <pre id="errors" class="errors">No errors.</pre>
+    </section>
+
+    <footer>TextCalc is a small educational language. Use one statement per line and end each statement with a semicolon.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

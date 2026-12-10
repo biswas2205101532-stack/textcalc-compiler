@@ -1,0 +1,105 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 28px 16px;
+  background: #f3f5f8;
+  color: #202938;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page { max-width: 900px; margin: 0 auto; }
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+h1 { margin: 0 0 7px; font-size: 27px; }
+header p { margin: 0; color: #647084; }
+.tag {
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #e4edff;
+  color: #2456a6;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.panel {
+  background: white;
+  border: 1px solid #e1e6ee;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 8px rgba(20, 35, 60, .04);
+}
+
+.section-heading, .actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+label, h2 { font-weight: 700; }
+h2 { margin: 0; font-size: 17px; }
+textarea {
+  display: block;
+  width: 100%;
+  min-height: 260px;
+  margin: 13px 0;
+  padding: 15px;
+  resize: vertical;
+  border: 1px solid #cbd3df;
+  border-radius: 7px;
+  background: #172033;
+  color: #e7edf7;
+  font: 15px/1.65 Consolas, "Courier New", monospace;
+  outline: none;
+}
+textarea:focus { border-color: #3977d5; }
+
+button {
+  border: 0;
+  border-radius: 6px;
+  padding: 10px 15px;
+  background: #2463c5;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+button:hover { filter: brightness(.95); }
+button:disabled { opacity: .6; cursor: wait; }
+button.secondary { background: #e9edf3; color: #263449; }
+
+.actions { justify-content: flex-start; }
+#status { margin-left: auto; color: #647084; font-size: 13px; }
+
+.output, .errors {
+  min-height: 70px;
+  margin: 12px 0 18px;
+  padding: 13px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  border-radius: 7px;
+  background: #f2f5f9;
+  color: #253247;
+  font: 14px/1.6 Consolas, "Courier New", monospace;
+}
+.errors { background: #fff4f2; color: #9c3025; }
+.error-title { margin-top: 8px; }
+footer { color: #6d7889; font-size: 13px; line-height: 1.5; }
+
+@media (max-width: 600px) {
+  body { padding: 18px 10px; }
+  header { align-items: flex-start; flex-direction: column; }
+  h1 { font-size: 23px; }
+  .panel { padding: 13px; }
+  .section-heading { align-items: flex-start; }
+  textarea { min-height: 220px; }
+}

@@ -1,0 +1,7 @@
+node_modules/
+
+compiler/lex.yy.c
+compiler/parser.tab.c
+compiler/parser.tab.h
+compiler/textcalc
+compiler/textcalc.exe
